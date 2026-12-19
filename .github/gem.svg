@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>redhound</title>
-  <path fill="#217ea6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#3bcbd8" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#184c7b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#29b2d1" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M20 41h10l6-17 8 32 6-15h10" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>redhound — A red tracking hound</title>
+  <path fill="#C73243" d="M9 26 42 8 70 16 73 35 96 40 91 58 63 66 54 90 21 82Z"/>
+  <path fill="#F3583C" d="M9 26 42 8 32 57 15 67 6 59Z"/>
+  <path fill="#712440" d="M8 26 28 21 24 54 13 63 6 59Z"/>
+  <path fill="#FFB970" d="M56 49 92 50 91 58 63 66 54 90 39 85Z"/>
+  <ellipse fill="#2E456A" cx="60" cy="32" rx="5" ry="5"/>
+  <ellipse fill="#2E456A" cx="90" cy="44" rx="7" ry="7"/>
+  <path stroke="#13B7A6" stroke-width="6" fill="none" d="M28 76 57 86"/>
 </svg>
