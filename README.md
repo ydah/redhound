@@ -5,11 +5,23 @@
 </p>
 
 <p align="center">
-  <a href="https://rubygems.org/gems/redhound"><img src="https://img.shields.io/gem/v/redhound?include_prereleases" alt="Gem version including prereleases"></a>
-  <a href="https://github.com/ydah/redhound/actions/workflows/main.yml"><img src="https://github.com/ydah/redhound/actions/workflows/main.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="#installation"><img src="https://img.shields.io/badge/Ruby-%3E%3D%203.3-cc342d.svg" alt="Ruby 3.3 or newer"></a>
+  <a href="https://rubygems.org/gems/redhound"><img src="https://img.shields.io/gem/v/redhound?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/redhound"><img src="https://img.shields.io/gem/dt/redhound?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="redhound.gemspec"><img src="https://img.shields.io/badge/Ruby-3.3%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.3"></a>
+  <a href="https://github.com/ydah/redhound/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/redhound/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/redhound/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/redhound/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://github.com/ydah/redhound/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/redhound/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
+  <a href="https://ydah.github.io/redhound/"><img src="https://img.shields.io/badge/website-project-317a66?style=flat-square" alt="Website"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
+  <a href="https://github.com/ydah/redhound/issues"><img src="https://img.shields.io/github/issues/ydah/redhound?style=flat-square&amp;label=issues" alt="Open issues"></a>
+</p>
+
+<p align="center">
   <a href="#platforms"><img src="https://img.shields.io/badge/platforms-Linux%20%7C%20macOS-555.svg" alt="Linux and macOS"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
 </p>
 
 <p align="center">
