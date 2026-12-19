@@ -1,0 +1,3 @@
+module Shellwords
+  def self.split: (String) -> Array[String]
+end
